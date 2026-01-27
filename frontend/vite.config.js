@@ -7,7 +7,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'https://hrms-lite-assignment-hzyxb0z1b.vercel.app',
+        target: 'https://hrms-lite-assignment-bay.vercel.app',
         changeOrigin: true,
       }
     }
