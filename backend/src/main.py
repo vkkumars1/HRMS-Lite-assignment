@@ -23,7 +23,7 @@ app = FastAPI(title="HRMS Lite API", version="1.0.0")
 # CORS configuration
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["*", "https://hrms-lite-assignment-hzyxb0z1b.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

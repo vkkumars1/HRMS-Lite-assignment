@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = '/api';
+const API_URL = 'https://hrms-lite-assignment-hzyxb0z1b.vercel.app/api';
 
 const api = axios.create({
   baseURL: API_URL,
