@@ -1,0 +1,17 @@
+{
+  "name": "hrms-lite-application",
+  "version": "1.0.0",
+  "description": "HRMS Lite - Unified Development Server",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && python -m uvicorn src.main:app --reload --host 0.0.0.0 --port 8000",
+    "frontend": "cd frontend && npm run dev",
+    "start": "cd backend && python -m uvicorn src.main:app --host 0.0.0.0 --port 8000",
+    "install:all": "cd frontend && npm install && cd ../backend && pip install -r requirements.txt",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
