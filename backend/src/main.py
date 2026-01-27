@@ -16,14 +16,19 @@ import models
 import schemas
 
 # Create tables
-Base.metadata.create_all(bind=engine)
+try:
+    Base.metadata.create_all(bind=engine)
+except Exception as e:
+    print(f"❌ DATABASE CONNECTION ERROR: {e}")
+    # We continue so the app doesn't crash immediately, giving a chance to see the error on /api/health if needed
+    pass
 
 app = FastAPI(title="HRMS Lite API", version="1.0.0")
 
 # CORS configuration
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*", "https://hrms-lite-assignment-hzyxb0z1b.vercel.app"],
+    allow_origins=["*", "https://hrms-lite-assignment-hy4uywuwb.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
