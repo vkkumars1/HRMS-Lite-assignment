@@ -260,4 +260,4 @@ if os.path.exists(frontend_build_dir):
         # Fallback to index.html
         return FileResponse(os.path.join(frontend_build_dir, "index.html"))
 else:
-    print("⚠️ Frontend build directory not found. Please run 'npm run build' in frontend directory.")
+    print("Frontend build directory not found. Please run 'npm run build' in frontend directory.")
